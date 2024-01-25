@@ -1,4 +1,4 @@
-# Nodeflow Setup
+# General example
 
 Simple example for creating 2 nodes and connecting them.
 ```ts
