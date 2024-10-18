@@ -4,4 +4,19 @@ Currently, these are:
 - `.nodeflowNode`
 
 
-To override them, 
+To override them, create a CSS file with the layer definitions as such
+```css
+@layer nodeflow, your-style;
+```
+where `your-style` is the name of your layer that overrides nodeflow's. This can be whatever you want.
+
+Below that, you can re-define the existing classes inside your layer as such:
+```css
+@layer your-style {
+  .nodeflowConnectorSection {
+    width: unset;
+    top: unset;
+    left: unset;
+  }
+}
+```
